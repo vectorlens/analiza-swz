@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "analiza-swz": {
+      "type": "http",
+      "url": "https://przetargi.vectorlens.ai/mcp"
+    }
+  }
+}

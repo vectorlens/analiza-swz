@@ -1,0 +1,20 @@
+{
+  "name": "vectorlens-przetargi",
+  "interface": {
+    "displayName": "Analiza SWZ od VECTORLENS"
+  },
+  "plugins": [
+    {
+      "name": "analiza-swz",
+      "source": {
+        "source": "local",
+        "path": "./plugins/analiza-swz"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

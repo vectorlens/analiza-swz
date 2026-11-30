@@ -1,0 +1,35 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "analiza-swz",
+  "version": "0.1.1",
+  "description": "Analiza SWZ i zmian w dokumentacji przetargowej z e-Zamówień. Sprawdź termin, wadium i wersje umowy z odsyłaczami do źródeł.",
+  "author": {
+    "name": "VECTORLENS"
+  },
+  "license": "MIT",
+  "keywords": [
+    "analiza SWZ",
+    "dokumentacja przetargowa",
+    "e-Zamówienia",
+    "public procurement",
+    "tender documents"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Analiza SWZ",
+        "shortDescription": "Sprawdź wymagania, zmiany i odpowiedzi zamawiającego.",
+        "developerName": "VECTORLENS",
+        "category": "Productivity",
+        "capabilities": [
+          "Read"
+        ],
+        "defaultPrompt": [
+          "Czy zmiana SWZ przesunęła termin składania ofert? Podaj źródła.",
+          "Porównaj dwie wersje projektu umowy. Co się zmieniło?",
+          "Czy zamawiający przyjął propozycję wykonawcy? Pokaż pytanie i odpowiedź."
+        ]
+      }
+    }
+  }
+}

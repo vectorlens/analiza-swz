@@ -1,0 +1,13 @@
+{
+  "name": "vectorlens-przetargi",
+  "owner": {
+    "name": "VECTORLENS"
+  },
+  "plugins": [
+    {
+      "name": "analiza-swz",
+      "source": "./plugins/analiza-swz",
+      "description": "Analiza SWZ i zmian w dokumentacji przetargowej z e-Zamówień. Sprawdź termin, wadium i wersje umowy z odsyłaczami do źródeł."
+    }
+  ]
+}

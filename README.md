@@ -1,0 +1,35 @@
+# Analiza SWZ
+
+[English](README.en.md)
+
+Sprawdź w Claude, do kiedy złożyć ofertę, czy trzeba wnieść wadium i które zapisy umowy zmienił zamawiający. Wystarczy link do publicznego postępowania na **e-Zamówieniach**. Claude wskazuje dokumenty i strony, na których możesz sprawdzić odpowiedź. Korzystanie z Analizy SWZ jest bezpłatne.
+
+**[Połącz Analizę SWZ z Claude](https://przetargi.vectorlens.ai/)**
+
+Masz już połączony konektor? [Wybierz pierwsze pytanie](https://przetargi.vectorlens.ai/#pytanie).
+
+## Przykład z przetargu
+
+[Przetarg na remont Biblioteki Uniwersyteckiej w Toruniu](https://ezamowienia.gov.pl/mp-client/search/list/ocds-148610-f9fff13e-204d-4b35-a053-311fdcd496e5)
+
+> Czy zamawiający przesunął termin składania ofert? Wskaż dokument i stronę dla każdej zmiany.
+
+Pierwotny termin przypadał 28 października 2026 r. Pierwsza zmiana przesunęła go na 5 listopada, a kolejna na **19 listopada o 11:00**. [SWZ][original] · [Modyfikacja nr 3][first] · [Modyfikacja nr 4][second]
+
+<details>
+<summary>Konfiguracja ręczna, Claude Code i ChatGPT Desktop</summary>
+
+W kliencie obsługującym zdalny MCP przez HTTP podaj nazwę **Analiza SWZ** i adres `https://przetargi.vectorlens.ai/mcp`. W Claude możesz otworzyć gotowy formularz dla [konta osobistego](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Analiza+SWZ&connectorUrl=https%3A%2F%2Fprzetargi.vectorlens.ai%2Fmcp) lub [właściciela zespołu](https://claude.ai/admin-settings/connectors?modal=add-custom-connector&connectorName=Analiza+SWZ&connectorUrl=https%3A%2F%2Fprzetargi.vectorlens.ai%2Fmcp). Po dodaniu konektora przez właściciela członkowie zespołu wybierają **Analiza SWZ → Connect** w [swoich konektorach](https://claude.ai/customize/connectors).
+
+| Klient | Jak dodać |
+|---|---|
+| Claude Code | Wpisz `/plugin install analiza-swz --marketplace vectorlens/analiza-swz` i otwórz nową sesję. |
+| ChatGPT Desktop, lokalny tryb Work/Codex | Po sklonowaniu repozytorium uruchom z folderu nadrzędnego `codex plugin marketplace add ./analiza-swz`, następnie `codex plugin add analiza-swz@vectorlens-przetargi`. Wybierz wtyczkę w nowej rozmowie. |
+
+</details>
+
+Konfiguracja konektora jest dostępna na licencji MIT. [Prywatność](PRIVACY.md) · [Licencja](LICENSE) · [Pomoc i zgłoszenia](https://github.com/vectorlens/analiza-swz/issues)
+
+[original]: https://ezamowienia.gov.pl/mp-readmodels/api/Tender/DownloadDocument/ocds-148610-f9fff13e-204d-4b35-a053-311fdcd496e5/ocds-148610-f9fff13e-204d-4b35-a053-311fdcd496e5_13#page=9
+[first]: https://ezamowienia.gov.pl/mp-readmodels/api/Tender/DownloadDocument/ocds-148610-f9fff13e-204d-4b35-a053-311fdcd496e5/ocds-148610-f9fff13e-204d-4b35-a053-311fdcd496e5_32#page=1
+[second]: https://ezamowienia.gov.pl/mp-readmodels/api/Tender/DownloadDocument/ocds-148610-f9fff13e-204d-4b35-a053-311fdcd496e5/ocds-148610-f9fff13e-204d-4b35-a053-311fdcd496e5_47#page=1
