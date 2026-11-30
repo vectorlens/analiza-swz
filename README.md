@@ -2,11 +2,11 @@
 
 [English](README.en.md)
 
-Sprawdź w Claude, do kiedy złożyć ofertę, czy trzeba wnieść wadium i które zapisy umowy zmienił zamawiający. Wystarczy link do publicznego postępowania na **e-Zamówieniach**. Claude wskazuje dokumenty i strony, na których możesz sprawdzić odpowiedź. Korzystanie z Analizy SWZ jest bezpłatne.
+Sprawdź w Claude, do kiedy złożyć ofertę, czy trzeba wnieść wadium i które zapisy umowy zmienił zamawiający. Wystarczy link do publicznego postępowania na **e-Zamówieniach**. Claude wskazuje dokumenty i strony, na których możesz sprawdzić odpowiedź. Konektor łączy się z bezpłatną usługą VECTORLENS. Nie wymaga konta VECTORLENS.
 
 **[Połącz Analizę SWZ z Claude](https://przetargi.vectorlens.ai/)**
 
-Masz już połączony konektor? [Wybierz pierwsze pytanie](https://przetargi.vectorlens.ai/#pytanie).
+[Zobacz 36-sekundowe demo](https://przetargi.vectorlens.ai/#film) · [Zadaj pierwsze pytanie](https://przetargi.vectorlens.ai/#pytanie)
 
 ## Przykład z przetargu
 
@@ -23,12 +23,12 @@ W kliencie obsługującym zdalny MCP przez HTTP podaj nazwę **Analiza SWZ** i a
 
 | Klient | Jak dodać |
 |---|---|
-| Claude Code | Wpisz `/plugin install analiza-swz --marketplace vectorlens/analiza-swz` i otwórz nową sesję. |
-| ChatGPT Desktop, lokalny tryb Work/Codex | Po sklonowaniu repozytorium uruchom z folderu nadrzędnego `codex plugin marketplace add ./analiza-swz`, następnie `codex plugin add analiza-swz@vectorlens-przetargi`. Wybierz wtyczkę w nowej rozmowie. |
+| Claude Code | W sesji wpisz `/plugin marketplace add vectorlens/analiza-swz`, a następnie `/plugin install analiza-swz@vectorlens-przetargi`. Potwierdź instalację i otwórz nową sesję. |
+| ChatGPT Desktop, lokalny tryb Work/Codex | W terminalu uruchom `codex plugin marketplace add https://github.com/vectorlens/analiza-swz.git`, następnie `codex plugin add analiza-swz@vectorlens-przetargi`. Wybierz wtyczkę w nowej rozmowie. |
 
 </details>
 
-Konfiguracja konektora jest dostępna na licencji MIT. [Prywatność](PRIVACY.md) · [Licencja](LICENSE) · [Pomoc i zgłoszenia](https://github.com/vectorlens/analiza-swz/issues)
+Wersja 1.x zachowuje nazwę wtyczki `analiza-swz`, nazwę katalogu `vectorlens-przetargi` i adres usługi MCP przez HTTP podany wyżej. Konfiguracja i instrukcje w tym repozytorium są dostępne na licencji MIT. [Licencja](LICENSE) · [Prywatność](https://przetargi.vectorlens.ai/privacy) · [Pomoc](mailto:hello@vectorlens.ai) · [Zgłoś problem](https://github.com/vectorlens/analiza-swz/issues)
 
 [original]: https://ezamowienia.gov.pl/mp-readmodels/api/Tender/DownloadDocument/ocds-148610-f9fff13e-204d-4b35-a053-311fdcd496e5/ocds-148610-f9fff13e-204d-4b35-a053-311fdcd496e5_13#page=9
 [first]: https://ezamowienia.gov.pl/mp-readmodels/api/Tender/DownloadDocument/ocds-148610-f9fff13e-204d-4b35-a053-311fdcd496e5/ocds-148610-f9fff13e-204d-4b35-a053-311fdcd496e5_32#page=1

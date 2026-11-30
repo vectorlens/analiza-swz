@@ -1,6 +1,6 @@
 {
   "name": "analiza-swz",
-  "version": "0.1.1",
+  "version": "1.0.0",
   "description": "Analiza SWZ i zmian w dokumentacji przetargowej z e-Zamówień. Sprawdź termin, wadium i wersje umowy z odsyłaczami do źródeł.",
   "author": {
     "name": "VECTORLENS"
@@ -14,12 +14,12 @@
     "tender documents"
   ],
   "displayName": "Analiza SWZ od VECTORLENS",
-  "homepage": "https://github.com/vectorlens/analiza-swz",
+  "homepage": "https://przetargi.vectorlens.ai/",
   "icon": "./.claude-plugin/icon.png",
   "network": {
     "hosts": [
       "przetargi.vectorlens.ai"
     ]
   },
-  "privacyPolicyUrl": "https://github.com/vectorlens/analiza-swz/blob/main/PRIVACY.md"
+  "privacyPolicyUrl": "https://przetargi.vectorlens.ai/privacy"
 }

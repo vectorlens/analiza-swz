@@ -2,11 +2,11 @@
 
 [Polski](README.md)
 
-Check the bid deadline, bid security requirements and contract amendments for a public tender on Poland’s **e-Zamówienia** platform. Give Claude the procedure link and ask what changed. Follow the citations back to the original pages. Analiza SWZ is free to use.
+Check the bid deadline, bid security requirements and contract amendments for a public tender on Poland’s **e-Zamówienia** platform. Give Claude the procedure link and ask what changed. Follow the citations back to the original pages. The connector uses the free VECTORLENS service. No VECTORLENS account is required.
 
 **[Connect Analiza SWZ to Claude (setup in Polish)](https://przetargi.vectorlens.ai/)**
 
-Already connected? [Choose your first question (in Polish)](https://przetargi.vectorlens.ai/#pytanie). You can edit the question in Claude before sending it.
+[Watch the 36-second demo](https://przetargi.vectorlens.ai/#film) · [Ask your first question (in Polish)](https://przetargi.vectorlens.ai/#pytanie)
 
 ## A public tender example
 
@@ -19,9 +19,9 @@ The deadline moved from 28 October 2026 to 5 November, then to **19 November at 
 
 Configure a remote HTTP MCP server named **Analiza SWZ** with the URL `https://przetargi.vectorlens.ai/mcp`. Claude has prefilled forms for [personal accounts](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Analiza+SWZ&connectorUrl=https%3A%2F%2Fprzetargi.vectorlens.ai%2Fmcp) and [Team workspace owners](https://claude.ai/admin-settings/connectors?modal=add-custom-connector&connectorName=Analiza+SWZ&connectorUrl=https%3A%2F%2Fprzetargi.vectorlens.ai%2Fmcp). After the owner adds the connector, members select **Analiza SWZ → Connect** in [their connector settings](https://claude.ai/customize/connectors).
 
-- **Claude Code** — run `/plugin install analiza-swz --marketplace vectorlens/analiza-swz` and start a new session.
-- **ChatGPT Desktop, local Work/Codex mode** — clone this repository. From its parent directory run `codex plugin marketplace add ./analiza-swz`, then `codex plugin add analiza-swz@vectorlens-przetargi`. Select the plugin in a new local conversation.
+- **Claude Code** — in a session, run `/plugin marketplace add vectorlens/analiza-swz`, then `/plugin install analiza-swz@vectorlens-przetargi`. Confirm the installation and start a new session.
+- **ChatGPT Desktop, local Work/Codex mode** — in a terminal, run `codex plugin marketplace add https://github.com/vectorlens/analiza-swz.git`, then `codex plugin add analiza-swz@vectorlens-przetargi`. Select the plugin in a new local conversation.
 
 </details>
 
-The connector configuration is MIT licensed. [Privacy](PRIVACY.md#english) · [License](LICENSE) · [Support](https://github.com/vectorlens/analiza-swz/issues)
+Version 1.x keeps the plugin name `analiza-swz`, the marketplace name `vectorlens-przetargi` and the HTTP MCP URL above. The connector configuration and instructions in this repository are MIT licensed. [License](LICENSE) · [Privacy](https://przetargi.vectorlens.ai/privacy#english) · [Support](mailto:hello@vectorlens.ai) · [Report an issue](https://github.com/vectorlens/analiza-swz/issues)

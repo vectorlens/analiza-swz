@@ -4,17 +4,17 @@ Wklej w Claude link do postępowania na e-Zamówieniach. Sprawdź termin i wadiu
 
 **[Połącz Analizę SWZ z Claude](https://przetargi.vectorlens.ai/)**
 
-Masz już połączony konektor? [Wybierz pierwsze pytanie](https://przetargi.vectorlens.ai/#pytanie).
+[Zobacz 36-sekundowe demo](https://przetargi.vectorlens.ai/#film) · [Zadaj pierwsze pytanie](https://przetargi.vectorlens.ai/#pytanie)
 
 <details>
 <summary>Instalacja w Claude Code</summary>
 
-Wpisz `/plugin install analiza-swz --marketplace vectorlens/analiza-swz` i otwórz nową sesję.
+Wpisz `/plugin marketplace add vectorlens/analiza-swz`, a następnie `/plugin install analiza-swz@vectorlens-przetargi`. Potwierdź instalację i otwórz nową sesję.
 
 </details>
 
-[Przykład z dokumentami źródłowymi](https://github.com/vectorlens/analiza-swz#przykład-z-przetargu) · [Prywatność](https://github.com/vectorlens/analiza-swz/blob/main/PRIVACY.md)
+[Przykład z dokumentami źródłowymi](https://github.com/vectorlens/analiza-swz#przykład-z-przetargu) · [Prywatność](https://przetargi.vectorlens.ai/privacy)
 
 ## English
 
-Use Claude to review bid deadlines, compare contract versions and see how the buyer answered a bidder’s question. The setup page and sample questions are in Polish. Analiza SWZ is free to use. [English guide and worked example](https://github.com/vectorlens/analiza-swz/blob/main/README.en.md)
+Use Claude to review bid deadlines, compare contract versions and see how the buyer answered a bidder’s question. The setup page and sample questions are in Polish. The connector uses the free VECTORLENS service. The configuration and instructions are MIT licensed. [English guide and worked example](https://github.com/vectorlens/analiza-swz/blob/main/README.en.md)

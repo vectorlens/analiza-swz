@@ -9,5 +9,8 @@
       "source": "./plugins/analiza-swz",
       "description": "Analiza SWZ i zmian w dokumentacji przetargowej z e-Zamówień. Sprawdź termin, wadium i wersje umowy z odsyłaczami do źródeł."
     }
-  ]
+  ],
+  "metadata": {
+    "description": "Darmowy konektor do analizy SWZ, zmian umów i odpowiedzi zamawiających na e-Zamówieniach."
+  }
 }
