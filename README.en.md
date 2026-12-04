@@ -24,4 +24,4 @@ Configure a remote HTTP MCP server named **Analiza SWZ** with the URL `https://p
 
 </details>
 
-Version 1.x keeps the plugin name `analiza-swz`, the marketplace name `vectorlens-przetargi` and the HTTP MCP URL above. The connector configuration and instructions in this repository are MIT licensed. [License](LICENSE) · [Privacy](https://przetargi.vectorlens.ai/privacy#english) · [Support](mailto:hello@vectorlens.ai) · [Report an issue](https://github.com/vectorlens/analiza-swz/issues)
+Version 1.x keeps the plugin name `analiza-swz`, the marketplace name `vectorlens-przetargi` and the HTTP MCP URL above. The connector configuration and instructions in this repository are MIT licensed. [License](LICENSE) · [Terms](https://przetargi.vectorlens.ai/terms) · [Privacy](https://przetargi.vectorlens.ai/privacy#english) · [Support](mailto:hello@vectorlens.ai) · [Report an issue](https://github.com/vectorlens/analiza-swz/issues)

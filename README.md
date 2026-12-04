@@ -28,7 +28,7 @@ W kliencie obsługującym zdalny MCP przez HTTP podaj nazwę **Analiza SWZ** i a
 
 </details>
 
-Wersja 1.x zachowuje nazwę wtyczki `analiza-swz`, nazwę katalogu `vectorlens-przetargi` i adres usługi MCP przez HTTP podany wyżej. Konfiguracja i instrukcje w tym repozytorium są dostępne na licencji MIT. [Licencja](LICENSE) · [Prywatność](https://przetargi.vectorlens.ai/privacy) · [Pomoc](mailto:hello@vectorlens.ai) · [Zgłoś problem](https://github.com/vectorlens/analiza-swz/issues)
+Wersja 1.x zachowuje nazwę wtyczki `analiza-swz`, nazwę katalogu `vectorlens-przetargi` i adres usługi MCP przez HTTP podany wyżej. Konfiguracja i instrukcje w tym repozytorium są dostępne na licencji MIT. [Licencja](LICENSE) · [Regulamin](https://przetargi.vectorlens.ai/regulamin) · [Prywatność](https://przetargi.vectorlens.ai/privacy) · [Pomoc](mailto:hello@vectorlens.ai) · [Zgłoś problem](https://github.com/vectorlens/analiza-swz/issues)
 
 [original]: https://ezamowienia.gov.pl/mp-readmodels/api/Tender/DownloadDocument/ocds-148610-f9fff13e-204d-4b35-a053-311fdcd496e5/ocds-148610-f9fff13e-204d-4b35-a053-311fdcd496e5_13#page=10
 [first]: https://ezamowienia.gov.pl/mp-readmodels/api/Tender/DownloadDocument/ocds-148610-f9fff13e-204d-4b35-a053-311fdcd496e5/ocds-148610-f9fff13e-204d-4b35-a053-311fdcd496e5_32#page=1

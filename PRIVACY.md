@@ -1,7 +1,7 @@
 # Prywatność · Analiza SWZ
 
-Wysyłaj przez konektor linki do publicznych postępowań i pytania o dokumentację przetargową. Polityka prywatności opisuje przekazywane dane, przechowywane statystyki i prawa użytkownika. [Polityka prywatności](https://przetargi.vectorlens.ai/privacy) · [Kontakt z VECTORLENS](mailto:hello@vectorlens.ai)
+Usługę Analiza SWZ świadczy VECTORLENS sp. z o.o. na zasadach [Regulaminu](https://przetargi.vectorlens.ai/regulamin). Przetwarzanie danych opisuje [Polityka prywatności](https://przetargi.vectorlens.ai/privacy). Przez konektor przekazuj linki do publicznych postępowań i pytania o dokumentację przetargową. [Kontakt z VECTORLENS](mailto:hello@vectorlens.ai)
 
 ## English
 
-Use the connector with public tender links and procurement documents. The privacy policy explains which data the service receives, which statistics it keeps and how to exercise your rights. [Privacy policy](https://przetargi.vectorlens.ai/privacy#english) · [Contact VECTORLENS](mailto:hello@vectorlens.ai)
+Analiza SWZ is provided by VECTORLENS sp. z o.o. under its [Terms of Service](https://przetargi.vectorlens.ai/terms). The [Privacy Policy](https://przetargi.vectorlens.ai/privacy#english) describes how data is processed. Use the connector with public tender links and questions about procurement documents. [Contact VECTORLENS](mailto:hello@vectorlens.ai)

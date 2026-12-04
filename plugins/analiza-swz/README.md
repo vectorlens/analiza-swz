@@ -13,7 +13,7 @@ Wpisz `/plugin marketplace add vectorlens/analiza-swz`, a następnie `/plugin in
 
 </details>
 
-[Przykład z dokumentami źródłowymi](https://github.com/vectorlens/analiza-swz#przykład-z-przetargu) · [Prywatność](https://przetargi.vectorlens.ai/privacy)
+[Przykład z dokumentami źródłowymi](https://github.com/vectorlens/analiza-swz#przykład-z-przetargu) · [Regulamin](https://przetargi.vectorlens.ai/regulamin) · [Prywatność](https://przetargi.vectorlens.ai/privacy)
 
 ## English
 
